@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Random Password Generator</title>
+	<link rel="stylesheet" href="style.css">
+</head>
+<body>
+	<div class="form-container">
+		<form>
+			<h2>Random Password Generator</h2>
+			<input type="number" id="length" placeholder="Enter password length">
+			<button type="button" id="generate" onclick="generateStrongPassword()">Generate Password</button>
+			<br><br>
+			<input type="text" id="field" placeholder="Your password will appear here" readonly>
+			<br><br>
+			<button type="reset" id="reset">Reset Password</button>
+		</form>
+  </div>
+
+	<script src="script.js"></script>
+</body>
+</html>
